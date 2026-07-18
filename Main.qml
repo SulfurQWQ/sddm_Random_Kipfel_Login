@@ -14,7 +14,7 @@ Item {
 
     FontLoader {
         id: localFont
-        source: Qt.resolvedUrl("GoogleSans/Google-Sans-Font-master/GoogleSans-Regular.ttf")
+        source: Qt.resolvedUrl("Google-Sans-Font-master/GoogleSans-Regular.ttf")
     }
 
     Image {
