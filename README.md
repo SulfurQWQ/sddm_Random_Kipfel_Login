@@ -45,7 +45,7 @@ It's a readme written in both `Chinese` and `English`
 ### use the login theme
 **Copy the whole folder you got into the Theme Folder**  
 **Ususally it's in `/usr/share/sddm/themes/`**  
-`sudo cp path/to/the/Folder /usr/share/sddm/themes/`
+`sudo cp -r path/to/the/Folder /usr/share/sddm/themes/`
 
 **Apply it in plasma Settings**
 **Reboot, then everything okay!**
